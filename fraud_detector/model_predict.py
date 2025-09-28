@@ -9,9 +9,7 @@ def load_model(path="fraud_detector/model.joblib"):
     if _model is None:
         try:
             _model = joblib.load(path)
-            print(f"✅ Loaded ML model from {path}")
         except FileNotFoundError:
-            print(f"⚠️  Model file not found at {path}, using default predictions")
             _model = None
     return _model
 
